@@ -15,3 +15,15 @@
 |2|COM/NAV Frequencies|4|
 |4|Transponder|4|
 |5|DME|4|
+
+|Switch|
+|------|
+|Carb Heat|
+|Lights|
+|Master|
+|Fuel Pump|
+|Pitot Heat|
+|Fuel Tank Selector|
+|Trim|
+|Parking Brake|
+
